@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Space-Nujum/static/css/main.ff7b7eba.css",
+    "main.js": "/Space-Nujum/static/js/main.844a5ae8.js",
+    "index.html": "/Space-Nujum/index.html",
+    "main.ff7b7eba.css.map": "/Space-Nujum/static/css/main.ff7b7eba.css.map",
+    "main.844a5ae8.js.map": "/Space-Nujum/static/js/main.844a5ae8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ff7b7eba.css",
+    "static/js/main.844a5ae8.js"
+  ]
+}
